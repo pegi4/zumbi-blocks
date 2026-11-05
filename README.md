@@ -1,6 +1,6 @@
 # Zumbi Blocks — web revival
 
-**▶ Play: https://zumbi-blocks-classic.vitosenic.com** (desktop browser; single player + online multiplayer)
+**Not hosted right now.** The public site (zumbi-blocks-classic.vitosenic.com) and its Cloudflare Worker, Durable Objects and D1 leaderboard were deleted on 2026-11-05 to stay at $0. Run it locally with `cd server && npx wrangler dev` (see below).
 
 Bringing the original **Zumbi Blocks** (AdrianKS, 2013, Kongregate / Y8) back to the browser: first single player via Unity WebGL, then real online multiplayer.
 
@@ -42,7 +42,10 @@ npx wrangler dev          # http://localhost:8787  (serves ../game/Build/WebGL, 
 Open the page in two or more browser tabs/windows (keep the host's visible). Create server on one, join from the list or with the room code on the others.
 Relay + leaderboard + profile tests: `cd server && npm run dev:test` (fresh local state + D1 migrations, port 8799), then `BASE=localhost:8799 npm test`.
 
-## Deploy (Cloudflare account Vito.senic@gmail.com, id c7d9cc74b0354c939de1012aebe158cb)
+## Deploy (historical: everything below was deleted on 2026-11-05; the D1 database id in `server/wrangler.jsonc` no longer exists)
+Any re-host must be $0 (Workers Free plan or static only).
+
+Was on Cloudflare account Vito.senic@gmail.com, id c7d9cc74b0354c939de1012aebe158cb:
 ```
 cd server
 npx wrangler whoami       # must show Vito.senic@gmail.com's Account; otherwise run: npx wrangler login

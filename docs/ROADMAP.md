@@ -2,7 +2,7 @@
 
 Rule: **gameplay stays exactly like the original v0.7.** Everything here is around it: connection quality, getting into games, community.
 
-Live: https://zumbi-blocks-classic.vitosenic.com (also https://zumbi-blocks.vito-senic.workers.dev). Adrian approved public hosting 2026-10-09.
+Was live at https://zumbi-blocks-classic.vitosenic.com (and zumbi-blocks.vito-senic.workers.dev) from 2026-10-09 until 2026-11-05, when the Worker, Durable Objects, D1 leaderboard and analytics were deleted. Not hosted now. Adrian approved public hosting 2026-10-09.
 
 **Cost rule: must stay $0.** Cloudflare Workers Free plan only (free limits fail closed, never bill). Phase 2 (WebRTC) is also the cost fix: the more traffic goes over direct channels, the less the Durable Object receives (first release: host state only, see Phase 2). No paid TURN; strict-NAT players fall back to the WebSocket relay. If it ever outgrows the free quota, the backstop is a flat-price Hetzner VPS relay (~EUR 4-5/mo), not the $5 Cloudflare plan.
 
